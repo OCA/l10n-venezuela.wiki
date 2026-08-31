@@ -1,5 +1,5 @@
-
 # Wiki de l10n-venezuela
+
 Espacio de documentación de la localización venezolana de Odoo en OCA.
 
 > **Nota sobre el estado del repositorio.** La arquitectura de la localización
@@ -11,7 +11,7 @@ Espacio de documentación de la localización venezolana de Odoo en OCA.
 
 ### Referencia normativa (independiente de la implementación)
 
-- **[Basamento legal: nómina y parafiscales de Venezuela](Basamento-Legal-Nomina-Venezuela)**
+- **[Basamento legal: nómina y parafiscales de Venezuela](BASAMENTO‐LEGAL)**
   Conceptos, tasas, bases, topes, plazos y portales de declaración, con el
   fundamento en Gaceta Oficial y jurisprudencia de cada dato, y el nivel de
   confianza asociado. Incluye los parámetros volátiles que cambian por decreto,
@@ -23,7 +23,7 @@ Espacio de documentación de la localización venezolana de Odoo en OCA.
 
 ### Propuestas de implementación
 
-- **[Propuesta de localización 19.0 (bwealthics)](Propuesta-19.0-bwealthics)**
+- **[Propuesta de localización 19.0 (bwealthics)](Manual-de-la-Localizacion)**
   Una de las propuestas presentadas. Documenta una suite de trece módulos para
   Odoo 19 y los criterios de diseño detrás de ella.
 
